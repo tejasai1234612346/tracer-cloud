@@ -300,18 +300,6 @@ We've got your back when things go wrong:
 - **Performance Monitoring**: Bundle and runtime analysis
 - **AWS Debugging**: Detailed AWS API logging
 
-## 🤝 Contributing
-
-We'd love your help! Here's how:
-
-1. Follow the established code structure
-2. Use TypeScript for all new code
-3. Implement proper error handling
-4. Add comprehensive documentation
-5. Follow the component organization pattern
-6. **Test thoroughly** - we've got a great testing setup!
-7. Make sure all tests pass before submitting
-
 
 ## 🔮 What's Coming Next
 
